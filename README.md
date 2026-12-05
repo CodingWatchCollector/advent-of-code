@@ -1,2 +1,3 @@
-# advent-of-code-2024
- Advent of code 2024 JS
+# advent-of-code
+
+My Advent of Code solutions, in JS. Each year lives in its own branch (`2024`, `2026`, ...).
